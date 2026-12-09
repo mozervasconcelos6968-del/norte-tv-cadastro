@@ -308,9 +308,26 @@
       }
       function friendlyError(error) {
         var raw = ((error && error.message) || "").toLowerCase();
+        var code = ((error && (error.code || "")) + "").toLowerCase();
+        var status = error && (error.status || error.statusCode);
         // Recusa do gancho de aprovação ("Before User Created"): a conta só
         // é criada depois que o Tm aprova o pedido de acesso.
         if (raw.indexOf("aprov") !== -1 || raw.indexOf("aprovacao") !== -1 || raw.indexOf("approval") !== -1 || raw.indexOf("not approved") !== -1) {
+          return "Cadastro ainda não aprovado. Peça acesso e aguarde a aprovação do Tm.";
+        }
+        // O gancho devolve um erro genérico 500 ("unexpected_failure",
+        // "Invalid payload sent to hook", "Database error creating user")
+        // quando barra um cadastro sem aprovação — nesse projeto, esse é o
+        // único motivo de erro 500 na criação de conta, então ele também
+        // vira a mensagem de aprovação.
+        if (
+          status === 500 ||
+          code.indexOf("unexpected_failure") !== -1 ||
+          raw.indexOf("unexpected_failure") !== -1 ||
+          raw.indexOf("invalid payload sent to hook") !== -1 ||
+          raw.indexOf("database error creating user") !== -1 ||
+          raw.indexOf("database error saving new user") !== -1
+        ) {
           return "Cadastro ainda não aprovado. Peça acesso e aguarde a aprovação do Tm.";
         }
         if (raw.indexOf("already registered") !== -1 || raw.indexOf("already exists") !== -1 || raw.indexOf("user already") !== -1) {
