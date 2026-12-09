@@ -384,24 +384,32 @@
         }
         if (!valid) return;
 
-        if (!client) {
-          showMsg(msgPedido, "err", "Não foi possível conectar ao servidor. Confira sua internet e tente de novo.");
-          return;
-        }
-
         submitPedido.disabled = true;
         submitPedido.textContent = "Enviando pedido…";
 
-        client.from("pedidos_cadastro").insert({
-          nome: nome,
-          email: email,
-          whatsapp: whatsapp ? whatsapp : null,
-          status: "pendente"
-        }).then(function (result) {
+        // Envio direto para a API REST do Supabase com "Prefer: return=minimal".
+        // O insert do supabase-js pede a linha criada de volta, e visitantes
+        // anônimos não têm permissão de SELECT em pedidos_cadastro — por isso
+        // o pedido falhava. Com return=minimal o servidor só cria a linha.
+        fetch(SUPABASE_URL + "/rest/v1/pedidos_cadastro", {
+          method: "POST",
+          headers: {
+            "apikey": SUPABASE_ANON_KEY,
+            "Authorization": "Bearer " + SUPABASE_ANON_KEY,
+            "Content-Type": "application/json",
+            "Prefer": "return=minimal"
+          },
+          body: JSON.stringify({
+            nome: nome,
+            email: email,
+            whatsapp: whatsapp ? whatsapp : null,
+            status: "pendente"
+          })
+        }).then(function (response) {
           submitPedido.disabled = false;
           submitPedido.textContent = "Enviar pedido";
 
-          if (result.error) {
+          if (response.status !== 201 && response.status !== 204) {
             showMsg(msgPedido, "err", "Não foi possível enviar o pedido. Confira sua internet e tente de novo.");
             return;
           }
