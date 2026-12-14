@@ -1,6 +1,6 @@
 {
-  "version": "1.4.3",
-  "versionCode": 34,
-  "apkUrl": "https://github.com/mozervasconcelos6968-del/norte-tv-cadastro/releases/download/v1.4.3/Norte-Gestor-v1.4.3.apk",
-  "notes": "clientes ordenados por vencimento, quem esta pra vencer primeiro"
+  "version": "1.4.4",
+  "versionCode": 35,
+  "apkUrl": "https://github.com/mozervasconcelos6968-del/norte-tv-cadastro/releases/download/v1.4.4/Norte-Gestor-v1.4.4.apk",
+  "notes": "pagamento Pix automatico revendedor e sub, pacotes de creditos, aviso de vencimento, renovar 1 toque, comprovante"
 }
