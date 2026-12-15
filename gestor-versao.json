@@ -1,17 +1,15 @@
 {
-  "version": "1.8.8",
-  "versionCode": 79,
-  "apkUrl": "https://github.com/mozervasconcelos6968-del/norte-tv-cadastro/releases/download/v1.8.8/Norte-Gestor-v1.8.8.apk",
-  "versao": "1.8.8",
-  "codigo": 79,
-  "url": "https://github.com/mozervasconcelos6968-del/norte-tv-cadastro/releases/download/v1.8.8/Norte-Gestor-v1.8.8.apk",
-  "apk": "https://github.com/mozervasconcelos6968-del/norte-tv-cadastro/releases/download/v1.8.8/Norte-Gestor-v1.8.8.apk",
+  "version": "1.8.9",
+  "versionCode": 80,
+  "apkUrl": "https://github.com/mozervasconcelos6968-del/norte-tv-cadastro/releases/download/v1.8.9/Norte-Gestor-v1.8.9.apk",
+  "versao": "1.8.9",
+  "codigo": 80,
+  "url": "https://github.com/mozervasconcelos6968-del/norte-tv-cadastro/releases/download/v1.8.9/Norte-Gestor-v1.8.9.apk",
+  "apk": "https://github.com/mozervasconcelos6968-del/norte-tv-cadastro/releases/download/v1.8.9/Norte-Gestor-v1.8.9.apk",
   "novidades": [
-    "AutoReply removido do app",
-    "Evolution/QR e 'Em breve' removidos: WhatsApp automático só pela API oficial da Meta",
-    "Guia simples passo a passo para revenda/Master conectar o próprio WhatsApp",
-    "Custos por mensagem na tela: cobrança R$ 0,035, promoção R$ 0,3217, resposta 1.000 grátis/mês — cada um paga o seu",
-    "Chatbot, mensagens editáveis e liga/desliga por função mantidos"
+    "Removido o WhatsApp automático, a API oficial da Meta e o chatbot",
+    "Cobrança continua com mensagem manual pronta para enviar no WhatsApp",
+    "Mantidos Pix automático, clientes, Master/Master Pós, créditos e financeiro"
   ],
-  "notes": "AutoReply removido do app; Evolution/QR e 'Em breve' removidos: WhatsApp automático só pela API oficial da Meta; Guia simples passo a passo para revenda/Master conectar o próprio WhatsApp; Custos por mensagem na tela: cobrança R$ 0,035, promoção R$ 0,3217, resposta 1.000 grátis/mês — cada um paga o seu; Chatbot, mensagens editáveis e liga/desliga por função mantidos"
+  "notes": "Removido o WhatsApp automático, a API oficial da Meta e o chatbot; Cobrança continua com mensagem manual pronta para enviar no WhatsApp; Mantidos Pix automático, clientes, Master/Master Pós, créditos e financeiro"
 }
