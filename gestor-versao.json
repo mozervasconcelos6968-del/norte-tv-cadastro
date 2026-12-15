@@ -1,19 +1,19 @@
 {
-  "version": "1.8.6",
-  "versionCode": 77,
-  "apkUrl": "https://github.com/mozervasconcelos6968-del/norte-tv-cadastro/releases/download/v1.8.6/Norte-Gestor-v1.8.6.apk",
-  "versao": "1.8.6",
-  "codigo": 77,
-  "url": "https://github.com/mozervasconcelos6968-del/norte-tv-cadastro/releases/download/v1.8.6/Norte-Gestor-v1.8.6.apk",
-  "apk": "https://github.com/mozervasconcelos6968-del/norte-tv-cadastro/releases/download/v1.8.6/Norte-Gestor-v1.8.6.apk",
+  "version": "1.8.7",
+  "versionCode": 78,
+  "apkUrl": "https://github.com/mozervasconcelos6968-del/norte-tv-cadastro/releases/download/v1.8.7/Norte-Gestor-v1.8.7.apk",
+  "versao": "1.8.7",
+  "codigo": 78,
+  "url": "https://github.com/mozervasconcelos6968-del/norte-tv-cadastro/releases/download/v1.8.7/Norte-Gestor-v1.8.7.apk",
+  "apk": "https://github.com/mozervasconcelos6968-del/norte-tv-cadastro/releases/download/v1.8.7/Norte-Gestor-v1.8.7.apk",
   "novidades": [
-    "Chatbot no WhatsApp com menu: 1 Renovar, 2 Pix, 3 Teste, 4 Suporte, 5 Atendente",
-    "AutoReply no celular (teste): responde pela notificação mesmo com o app fechado",
+    "Correção: removido o AutoReply que o Google Play Protect bloqueava na instalação",
+    "Chatbot no WhatsApp com menu: 1 Renovar, 2 Pix, 3 Teste, 4 Suporte, 5 Atendente (via API oficial/servidor)",
     "API oficial do WhatsApp organizada: cada revendedor conecta o próprio número e paga o seu",
     "Valores por mensagem na tela: cobrança R$ 0,035, promoção R$ 0,3217, resposta 1.000 grátis/mês",
     "Mensagens do chatbot editáveis em Configurações > Mensagens, com restaurar padrão",
     "Liga/desliga do chatbot geral e de cada função",
-    "Tela de atualização agora mostra o que foi feito na atualização"
+    "Tela de atualização mostra o que foi feito na atualização"
   ],
-  "notes": "Chatbot no WhatsApp com menu: 1 Renovar, 2 Pix, 3 Teste, 4 Suporte, 5 Atendente; AutoReply no celular (teste): responde pela notificação mesmo com o app fechado; API oficial do WhatsApp organizada: cada revendedor conecta o próprio número e paga o seu; Valores por mensagem na tela: cobrança R$ 0,035, promoção R$ 0,3217, resposta 1.000 grátis/mês; Mensagens do chatbot editáveis em Configurações > Mensagens, com restaurar padrão; Liga/desliga do chatbot geral e de cada função; Tela de atualização agora mostra o que foi feito na atualização"
+  "notes": "Correção: removido o AutoReply que o Google Play Protect bloqueava na instalação; Chatbot no WhatsApp com menu: 1 Renovar, 2 Pix, 3 Teste, 4 Suporte, 5 Atendente (via API oficial/servidor); API oficial do WhatsApp organizada: cada revendedor conecta o próprio número e paga o seu; Valores por mensagem na tela: cobrança R$ 0,035, promoção R$ 0,3217, resposta 1.000 grátis/mês; Mensagens do chatbot editáveis em Configurações > Mensagens, com restaurar padrão; Liga/desliga do chatbot geral e de cada função; Tela de atualização mostra o que foi feito na atualização"
 }
