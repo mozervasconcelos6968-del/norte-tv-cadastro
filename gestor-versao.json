@@ -1,14 +1,14 @@
 {
-  "version": "1.9.3",
-  "versionCode": 84,
-  "apkUrl": "https://github.com/mozervasconcelos6968-del/norte-tv-cadastro/releases/download/v1.9.3/Norte-Gestor-v1.9.3.apk",
-  "versao": "1.9.3",
-  "codigo": 84,
-  "url": "https://github.com/mozervasconcelos6968-del/norte-tv-cadastro/releases/download/v1.9.3/Norte-Gestor-v1.9.3.apk",
-  "apk": "https://github.com/mozervasconcelos6968-del/norte-tv-cadastro/releases/download/v1.9.3/Norte-Gestor-v1.9.3.apk",
+  "version": "1.9.4",
+  "versionCode": 85,
+  "apkUrl": "https://github.com/mozervasconcelos6968-del/norte-tv-cadastro/releases/download/v1.9.4/Norte-Gestor-v1.9.4.apk",
+  "versao": "1.9.4",
+  "codigo": 85,
+  "url": "https://github.com/mozervasconcelos6968-del/norte-tv-cadastro/releases/download/v1.9.4/Norte-Gestor-v1.9.4.apk",
+  "apk": "https://github.com/mozervasconcelos6968-del/norte-tv-cadastro/releases/download/v1.9.4/Norte-Gestor-v1.9.4.apk",
   "novidades": [
-    "WhatsApp Automatico (Envio Automatico): menu e tela com o nome certo, bem visivel",
-    "Passo a passo serv00 e dados salvos continuam iguais"
+    "Assinatura da Norte Coders no rodapé do menu e na tela Novidades",
+    "Nada mudou no funcionamento: clientes, cobrança, Pix, créditos e WhatsApp Automático continuam iguais"
   ],
-  "notes": "WhatsApp Automatico (Envio Automatico): menu e tela com o nome certo, bem visivel; Passo a passo serv00 e dados salvos continuam iguais"
+  "notes": "Assinatura da Norte Coders no rodapé e Novidades; funcionamento igual"
 }
