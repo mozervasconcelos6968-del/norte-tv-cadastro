@@ -1,15 +1,15 @@
 {
-  "version": "1.9.1",
-  "versionCode": 82,
-  "apkUrl": "https://github.com/mozervasconcelos6968-del/norte-tv-cadastro/releases/download/v1.9.1/Norte-Gestor-v1.9.1.apk",
-  "versao": "1.9.1",
-  "codigo": 82,
-  "url": "https://github.com/mozervasconcelos6968-del/norte-tv-cadastro/releases/download/v1.9.1/Norte-Gestor-v1.9.1.apk",
-  "apk": "https://github.com/mozervasconcelos6968-del/norte-tv-cadastro/releases/download/v1.9.1/Norte-Gestor-v1.9.1.apk",
+  "version": "1.9.2",
+  "versionCode": 83,
+  "apkUrl": "https://github.com/mozervasconcelos6968-del/norte-tv-cadastro/releases/download/v1.9.2/Norte-Gestor-v1.9.2.apk",
+  "versao": "1.9.2",
+  "codigo": 83,
+  "url": "https://github.com/mozervasconcelos6968-del/norte-tv-cadastro/releases/download/v1.9.2/Norte-Gestor-v1.9.2.apk",
+  "apk": "https://github.com/mozervasconcelos6968-del/norte-tv-cadastro/releases/download/v1.9.2/Norte-Gestor-v1.9.2.apk",
   "novidades": [
-    "Cartao do cliente com opcoes separadas: Renovar no Gestor e Renovar no painel",
-    "Renovar no painel so abre o painel ao tocar nessa opcao e copia o login do cliente",
-    "Sinais verde/vermelho no cartao: renovado ou falta renovar no Gestor e no painel"
+    "Meu Servidor: cada revenda cadastra o proprio servidor gratis serv00 para a API do WhatsApp",
+    "Passo a passo no app: serv00.com, Brasil, resposta hostUNO sem .com, criar conta e confirmar e-mail",
+    "Cole os dados do servidor no Gestor; fica salvo so no aparelho, sem guardar senha"
   ],
-  "notes": "Cartao do cliente com opcoes separadas: Renovar no Gestor e Renovar no painel; Renovar no painel so abre o painel ao tocar nessa opcao e copia o login do cliente; Sinais verde/vermelho no cartao: renovado ou falta renovar no Gestor e no painel"
+  "notes": "Meu Servidor: cada revenda cadastra o proprio servidor gratis serv00 para a API do WhatsApp; Passo a passo no app: serv00.com, Brasil, resposta hostUNO sem .com, criar conta e confirmar e-mail; Cole os dados do servidor no Gestor; fica salvo so no aparelho, sem guardar senha"
 }
