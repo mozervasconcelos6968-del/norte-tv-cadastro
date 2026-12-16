@@ -1,15 +1,18 @@
 {
-  "version": "1.8.9",
-  "versionCode": 80,
-  "apkUrl": "https://github.com/mozervasconcelos6968-del/norte-tv-cadastro/releases/download/v1.8.9/Norte-Gestor-v1.8.9.apk",
-  "versao": "1.8.9",
-  "codigo": 80,
-  "url": "https://github.com/mozervasconcelos6968-del/norte-tv-cadastro/releases/download/v1.8.9/Norte-Gestor-v1.8.9.apk",
-  "apk": "https://github.com/mozervasconcelos6968-del/norte-tv-cadastro/releases/download/v1.8.9/Norte-Gestor-v1.8.9.apk",
+  "version": "1.9.0",
+  "versionCode": 81,
+  "apkUrl": "https://github.com/mozervasconcelos6968-del/norte-tv-cadastro/releases/download/v1.9.0/Norte-Gestor-v1.9.0.apk",
+  "versao": "1.9.0",
+  "codigo": 81,
+  "url": "https://github.com/mozervasconcelos6968-del/norte-tv-cadastro/releases/download/v1.9.0/Norte-Gestor-v1.9.0.apk",
+  "apk": "https://github.com/mozervasconcelos6968-del/norte-tv-cadastro/releases/download/v1.9.0/Norte-Gestor-v1.9.0.apk",
   "novidades": [
-    "Removido o WhatsApp automático, a API oficial da Meta e o chatbot",
-    "Cobrança continua com mensagem manual pronta para enviar no WhatsApp",
-    "Mantidos Pix automático, clientes, Master/Master Pós, créditos e financeiro"
+    "Meus Painéis: cadastre nome e link dos seus painéis e abra direto do Gestor",
+    "Pix pago aparece como 'Pagou — falta renovar no painel', com botão abrir painel e marcar renovado",
+    "Novidades da versão dentro do app, para ver os upgrades depois de atualizar",
+    "Troca de menu sem tela branca de carregando: abre na hora e atualiza discreto",
+    "Botão Atualizar no topo: recarrega plano, vencimento, créditos/saldo e status",
+    "Cadastro do cliente com painel, login e senha mascarada, mensagem pronta e ir direto ao painel"
   ],
-  "notes": "Removido o WhatsApp automático, a API oficial da Meta e o chatbot; Cobrança continua com mensagem manual pronta para enviar no WhatsApp; Mantidos Pix automático, clientes, Master/Master Pós, créditos e financeiro"
+  "notes": "Meus Painéis: cadastre nome e link dos seus painéis e abra direto do Gestor; Pix pago aparece como 'Pagou — falta renovar no painel', com botão abrir painel e marcar renovado; Novidades da versão dentro do app, para ver os upgrades depois de atualizar; Troca de menu sem tela branca de carregando: abre na hora e atualiza discreto; Botão Atualizar no topo: recarrega plano, vencimento, créditos/saldo e status; Cadastro do cliente com painel, login e senha mascarada, mensagem pronta e ir direto ao painel"
 }
