@@ -1,14 +1,1 @@
-{
-  "version": "1.9.4",
-  "versionCode": 85,
-  "apkUrl": "https://github.com/mozervasconcelos6968-del/norte-tv-cadastro/releases/download/v1.9.4/Norte-Gestor-v1.9.4.apk",
-  "versao": "1.9.4",
-  "codigo": 85,
-  "url": "https://github.com/mozervasconcelos6968-del/norte-tv-cadastro/releases/download/v1.9.4/Norte-Gestor-v1.9.4.apk",
-  "apk": "https://github.com/mozervasconcelos6968-del/norte-tv-cadastro/releases/download/v1.9.4/Norte-Gestor-v1.9.4.apk",
-  "novidades": [
-    "Assinatura da Norte Coders no rodapé do menu e na tela Novidades",
-    "Nada mudou no funcionamento: clientes, cobrança, Pix, créditos e WhatsApp Automático continuam iguais"
-  ],
-  "notes": "Assinatura da Norte Coders no rodapé e Novidades; funcionamento igual"
-}
+{"apk":"https://github.com/mozervasconcelos6968-del/norte-tv-cadastro/releases/download/v1.9.5/Norte-Gestor-v1.9.5.apk","apkUrl":"https://github.com/mozervasconcelos6968-del/norte-tv-cadastro/releases/download/v1.9.5/Norte-Gestor-v1.9.5.apk","codigo":86,"notes":"WhatsApp Automático com servidor próprio, horários configuráveis e registro de envios; começa desligado","novidades":["WhatsApp Automático com servidor próprio: lembrete 3 dias antes, no dia e no atraso, nos horários que você escolher","Interruptor ligado/desligado, testar conexão, envio de teste e registro de quem recebeu hoje","Botão Enviar pelo servidor na mensagem do cliente, sem abrir o WhatsApp","Revenda conecta o próprio WhatsApp por código e assina por R$ 5,99/mês no Pix para o dono; o automático começa desligado"],"url":"https://github.com/mozervasconcelos6968-del/norte-tv-cadastro/releases/download/v1.9.5/Norte-Gestor-v1.9.5.apk","versao":"1.9.5","version":"1.9.5","versionCode":86}
